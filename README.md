@@ -1,5 +1,9 @@
 # Auto E-commerce Scraper
 
+To get products of any Shopify store as JSON, use the [Shopify Scraper API](https://hasdata.com/apis/shopify-api?utm_source=github&utm_medium=syndication&utm_campaign=auto-ecommerce-scraper) from HasData.
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=auto-ecommerce-scraper) | [API documentation](https://docs.hasdata.com/apis/shopify/products?utm_source=github&utm_medium=syndication&utm_campaign=auto-ecommerce-scraper)
+
 ![Python 3.11 or newer badge](https://img.shields.io/badge/python-3.11+-blue) ![Powered by HasData badge](https://img.shields.io/badge/powered%20by-HasData-orange)
 
 [![HasData, the web scraping API behind the optional rendering](media/banner.png)](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=ecommerce-web-scraping-guide&utm_content=auto-ecommerce-scraper-readme)
