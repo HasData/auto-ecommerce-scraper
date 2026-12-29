@@ -6,6 +6,10 @@
 
 A universal web scraper for e-commerce sites with automatic platform detection and intelligent data extraction.
 
+Turn on the [HasData Web Scraping API](https://hasdata.com/apis/web-scraping-api?utm_source=github&utm_medium=syndication&utm_campaign=ecommerce-web-scraping-guide&utm_content=auto-ecommerce-scraper-readme-link) in the sidebar and enter your key to fetch pages with JavaScript rendering. AI extraction is optional.
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=ecommerce-web-scraping-guide&utm_content=auto-ecommerce-scraper-readme-link) · [API documentation](https://docs.hasdata.com/apis/web-scraping-api/llm-extraction?utm_source=github&utm_medium=syndication&utm_campaign=ecommerce-web-scraping-guide&utm_content=auto-ecommerce-scraper-readme-link)
+
 ## Table of Contents
 
 - [Auto E-commerce Scraper](#auto-e-commerce-scraper)
