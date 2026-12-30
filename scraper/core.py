@@ -190,7 +190,8 @@ class AutoScraper:
             "x-api-key": self.api_key,
         }
 
-        response = requests.post(api_url, json=payload, headers=headers, timeout=60)
+        # HasData gives a page up to 300 seconds to load, so the client waits as long
+        response = requests.post(api_url, json=payload, headers=headers, timeout=300)
         response.raise_for_status()
         self.hasdata_response = response.json()
 

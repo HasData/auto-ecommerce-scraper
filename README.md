@@ -89,10 +89,11 @@ No build step follows, the app runs from source.
 The list in `requirements.txt` is the whole footprint.
 
 ```txt
-streamlit>=1.30.0
-pandas>=2.0.0
-beautifulsoup4>=4.12.0
-requests>=2.31.0
+beautifulsoup4==4.14.3
+pandas==2.3.3
+Requests==2.32.5
+streamlit==1.52.2
+lxml>=5.1.0
 openpyxl>=3.1.0
 ```
 
@@ -180,7 +181,7 @@ from scraper.core import AutoScraper
 
 # Initialize scraper
 scraper = AutoScraper(
-    url="https://example.com/products",
+    url="https://books.toscrape.com",
     api_key="your_hasdata_key",  # Optional
     scrape_config={
         "jsRendering": True,
@@ -266,7 +267,7 @@ AI rules trade credits for structure on messy layouts.
 from scraper.core import UNIVERSAL_PRODUCT_RULES
 
 scraper = AutoScraper(
-    url="https://example.com/products",
+    url="https://books.toscrape.com",
     api_key="your_key",
     scrape_config={
         "jsRendering": True,
